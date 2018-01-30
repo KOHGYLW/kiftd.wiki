@@ -9,7 +9,7 @@
 [java](https://www.java.com/zh_CN/)
 这是一种广泛应用于web服务器应用开发的语言。当然，它的能力也不仅限于此（例如开发一款Minecraft...）。
 
-2，java 8安装成功后，请将下载好的kiftd解压到任意路径下（例如windows中 D://kift 或Mac os X中 ~/kift）。_如果您不确定java是否安装成功，您可以做个简单的验证，方法很简单，只需在windows的cmd控制台/Unix&Linux的shell终端中输入>  java -version > 即可，如果安装成功，则能看到java的版本信息等内容。_
+2，java 8安装成功后，请将下载好的kiftd解压到任意路径下（例如windows中 D://kift 或Mac os X中 ~/kift）。_如果您不确定java是否安装成功，您可以做个简单的验证，方法很简单，只需在windows的cmd控制台/Unix&Linux的shell终端中输入<code>  java -version </code> 即可，如果安装成功，则能看到java的版本信息等内容。_
 
 3，启动服务器：
 windows下，双击本应用主目录kiftd下的bin文件夹内的 startup.bat 文件，即可开启服务器。
